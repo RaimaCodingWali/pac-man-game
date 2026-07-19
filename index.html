@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0A192F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Pac-Man // Blueprint Grid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <div class="scoreboard" aria-live="polite">
+      <div class="scoreboard__group">
+        <span class="score-label">SCORE</span>
+        <span id="score-value" class="score-value">0</span>
+      </div>
+      <span class="scoreboard__divider" aria-hidden="true">|</span>
+      <div class="scoreboard__group">
+        <span class="score-label">HIGH SCORE</span>
+        <span id="high-score-value" class="score-value">0</span>
+      </div>
+      <div id="power-timer" class="power-timer" aria-hidden="true">
+        <span class="score-label">POWER TIMER:</span>
+        <span id="power-timer-value" class="score-value">10s</span>
+      </div>
+    </div>
+
+    <header class="header">
+      <h1 class="title">PAC-MAN</h1>
+      <p class="subtitle">BLUEPRINT / TECH-GRID</p>
+    </header>
+
+    <div id="game-container" class="game-container">
+      <div id="maze" class="maze" aria-label="Game maze"></div>
+      <div id="ghosts-layer" class="ghosts-layer" aria-hidden="true"></div>
+      <div id="pacman" class="pacman" aria-label="Pac-Man">
+        <div id="pacman-sprite" class="pacman__sprite">
+          <div class="pacman__body"></div>
+          <span class="pacman__eye"></span>
+        </div>
+      </div>
+      <div id="ready-screen" class="ready-screen" aria-hidden="true">
+        <p class="ready-screen__text">READY!</p>
+      </div>
+      <div id="game-over" class="game-over" aria-hidden="true">
+        <div class="game-over__panel">
+          <p class="game-over__text">GAME OVER</p>
+          <button type="button" id="restart-btn" class="restart-btn">RESTART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls" aria-label="Direction controls">
+      <button type="button" class="control-btn control-btn--up" data-direction="up" aria-label="Move up">&#9650;</button>
+      <div class="controls-row">
+        <button type="button" class="control-btn control-btn--left" data-direction="left" aria-label="Move left">&#9664;</button>
+        <button type="button" class="control-btn control-btn--down" data-direction="down" aria-label="Move down">&#9660;</button>
+        <button type="button" class="control-btn control-btn--right" data-direction="right" aria-label="Move right">&#9654;</button>
+      </div>
+    </div>
+
+    <p class="hint">Use arrow keys or on-screen buttons to move</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
